@@ -39,6 +39,8 @@ AudioNotes 默认在你的电脑上完成语音识别、笔记整理和内容问
 
 建议为 Docker Desktop 分配至少 12GB 内存；处理较长音视频时推荐 16GB，并预留约 10GB 磁盘空间。
 
+> 安装前如果想先用公开短音视频确认转写与 Markdown 笔记输出效果（无需本地配置 Docker、Ollama 或首次拉取约 2.15GB 模型），可先[在浏览器中试跑 AudioNotes](https://socialistic.ai/zh/skill/audionotes-4c90de?utm_source=github&utm_medium=readme&utm_campaign=20261209-audio-transcription&utm_content=hyperlink)；日常处理个人或敏感内容仍建议按下方步骤本地运行。
+
 ### 1. 准备本地模型
 
 ```bash
